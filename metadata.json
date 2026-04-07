@@ -1,0 +1,7 @@
+{
+  "name": "Global Explorer Insights",
+  "description": "A comprehensive country intelligence dashboard providing deep dives into demographics, economics, resources, and geography using Gemini AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
